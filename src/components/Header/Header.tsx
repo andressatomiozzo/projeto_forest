@@ -16,6 +16,9 @@ const Header = () => {
         <span className="bg-verde-900 py-2 px-4">27º</span>
         <span className="bg-verde-900 py-2 px-4 rounded-r-lg">emoji</span>
       </div>
+      <header>
+        <a href="#"></a>
+      </header>
       {!mediaLg && <p>oie</p>}
     </>
   );
