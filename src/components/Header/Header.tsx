@@ -14,7 +14,7 @@ const Header = () => {
 
   return (
     <>
-      <div className="text-verde-300 flex gap-0.5 justify-center md:justify-start">
+      <div className="text-verde-300 container m-auto flex gap-0.5 justify-center md:justify-start">
         <span className="bg-verde-900 relative py-2 px-4 pl-6 rounded-l-lg capitalize">
           <span className="neon absolute top-[calc(50%-0.25rem)] -left-1 size-2 rounded-full"></span>
           Quinta
@@ -22,7 +22,7 @@ const Header = () => {
         <span className="bg-verde-900 py-2 px-4">27º</span>
         <span className="bg-verde-900 py-2 px-4 rounded-r-lg">emoji</span>
       </div>
-      <header className="flex justify-between lg:items-center mt-6">
+      <header className="container m-auto flex justify-between lg:items-center mt-6 mb-8">
         <a href="./">
           <LogoIcon />
         </a>
@@ -40,7 +40,7 @@ const Header = () => {
           </button>
         )}
         {!mediaLg && menu && (
-          <div className="absolute top-0 left-0 w-full h-full backdrop-blur-md flex items-center" onClick={handleOutideClick}>
+          <div className="absolute top-0 left-0 w-full h-full backdrop-blur-md flex items-center z-40" onClick={handleOutideClick}>
             <Navigation/>
           </div>
         )}
