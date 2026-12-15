@@ -8,11 +8,24 @@
   --color-verde-800: #16281f;
   --color-verde-900: #0f1c15;
   --color-verde-950: #030504;
+
+  --animate-slide-in: slideIn 0.5s ease-in-out forwards;
+
+  @keyframes slideIn {
+    from {
+      opacity: 0;
+      
+    } to {
+      opacity: 1;
+    }
+  }
 }
 
 @layer base {
   body {
+    background-color: #030504;
     color: #fff;
+    font-family: sans-serif;
   }
 }
 
