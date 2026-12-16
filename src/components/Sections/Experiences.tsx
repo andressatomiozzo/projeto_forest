@@ -34,12 +34,10 @@ const expImages = [
 
 const Experiences = () => {
   return (
-    <section className="container mb-12 sm:mb-16 grid sm:grid-cols-2 gap-8">
-      <div className="bg-verde-950 p-6 sm:p-8 rounded-xl">
+    <section className="custom-container mb-12 sm:mb-16 grid sm:grid-cols-2 gap-8">
+      <div className="bg-verde-900 p-6 sm:p-8 rounded-xl">
         <p className="text-verde-200 mb-4 text-sm tracking-widest uppercase">Experiência explusivas</p>
-        <h2 className="mb-8 font-serif text-3xl sm:text-4xl lg:text-5xl text-balance capitalize">
-          Escolha sua próxima aventura
-        </h2>
+        <h2 className="mb-8 text-3xl sm:text-4xl lg:text-5xl text-balance capitalize">Escolha sua próxima aventura</h2>
 
         {expInfo.map((e) => (
           <div key={e.title}>
@@ -54,8 +52,14 @@ const Experiences = () => {
       <div className="grid grid-cols-2 *:even:row-span-2 gap-4">
         {expImages.map((img) => (
           <div key={img.description} className="group relative cursor-pointer rounded-xl overflow-hidden">
-            <img src={img.src} alt={img.description} className="size-full object-cover transition-transform group-hover:scale-110"/>
-            <span className="bg-linear-to-t from-verde-950/80 p-4 absolute inset-0 flex items-end opacity-0 transition-opacity group-hover:opacity-100" >{img.description}</span>
+            <img
+              src={img.src}
+              alt={img.description}
+              className="size-full object-cover transition-transform group-hover:scale-110"
+            />
+            <span className="bg-linear-to-t from-verde-950/80 p-4 absolute inset-0 flex items-end opacity-0 transition-opacity group-hover:opacity-100">
+              {img.description}
+            </span>
           </div>
         ))}
       </div>

@@ -4,7 +4,7 @@ import WildbeastIcon from "../../assets/svg/partners/wildbeast.svg?react";
 
 const Main = () => {
   return (
-    <main className="container m-auto">
+    <main className="custom-container m-auto">
       <div className="relative p-4 sm:px-8 pb-8 pt-12 sm:pt-64 rounded-2xl overflow-hidden *:not-first:relative *:not-first:z-10">
         <div>
           <img src={bgImg} alt="Imagem de fundo" className="absolute inset-0 size-full object-cover" />
@@ -16,7 +16,7 @@ const Main = () => {
             Reserve Hoje <ArrowIcon className="*:fill-current" />
           </a>
         </div>
-        <h1 className="mb-8 sm:mb-20 font-serif text-balance max-w-screen-sm text-4xl sm:text-5xl">
+        <h1 className="mb-8 sm:mb-20 text-balance max-w-screen-sm text-4xl sm:text-5xl">
           Venha experimentar a Vida na Floresta
         </h1>
         <div className="flex flex-col sm:flex-row gap-4 justify-between sm:items-end text-sm">

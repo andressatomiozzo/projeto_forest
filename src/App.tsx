@@ -4,6 +4,7 @@ import Main from './components/Main/Main'
 import Accommodations from './components/Sections/Accommodations'
 import Events from './components/Sections/Events'
 import Experiences from './components/Sections/Experiences'
+import Schedule from './components/Sections/Schedule'
 
 const App = () => {
   return (
@@ -13,6 +14,7 @@ const App = () => {
       <Accommodations/>
       <Events/>
       <Experiences/>
+      <Schedule/>
     </div>
   )
 }

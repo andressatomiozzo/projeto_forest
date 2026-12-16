@@ -25,7 +25,10 @@
   body {
     background-color: #030504;
     color: #fff;
-    font-family: sans-serif;
+    font-family:  "DM Sans", sans-serif;
+  }
+  h1, h2, h3, h4 {
+    font-family: "DM Serif Text", serif;
   }
 }
 
@@ -47,7 +50,7 @@
   background-image: radial-gradient(50% 100% at 50% 0%, rgb(46, 72, 44) 0%, rgb(22, 40, 31) 100%);
 }
 
-.container {
+.custom-container {
   width: 100%;
   margin-left: auto;
   margin-right: auto;
