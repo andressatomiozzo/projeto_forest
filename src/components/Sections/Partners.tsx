@@ -29,7 +29,7 @@ const partnersInfo = [
 
 const Partners = () => {
   return (
-    <section className="custom-container mb-0">
+    <section className="custom-container mb-12 sm:mb-16">
       <ul className="py-4 sm:py-8 flex flex-col sm:flex-row sm:gap-8 justify-center sm:justify-between items-center content-center max-sm:divide-y-2 divide-verde-900 sm:border-y-2 border-verde-900">
         {partnersInfo.map((p) => (
           <li key={p.description} className="p-4 ">

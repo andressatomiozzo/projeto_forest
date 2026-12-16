@@ -6,10 +6,11 @@ import Experiences from "./components/Sections/Experiences";
 import Schedule from "./components/Sections/Schedule";
 import Contacts from "./components/Sections/Contacts";
 import Partners from "./components/Sections/Partners";
+import Footer from "./components/Footer/Footer";
 
 const App = () => {
   return (
-    <div className="bg-verde-800 flex flex-col gap-12 sm:gap-16">
+    <div className="bg-verde-800">
       <Header />
       <Main />
       <Accommodations />
@@ -18,6 +19,7 @@ const App = () => {
       <Schedule />
       <Contacts />
       <Partners />
+      <Footer/>
     </div>
   );
 };

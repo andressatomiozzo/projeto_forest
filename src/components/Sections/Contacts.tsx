@@ -15,7 +15,7 @@ const contactsInfo = [
 
 const Contacts = () => {
   return (
-    <section className="custom-container grid lg:grid-cols-2 gap-8">
+    <section className="custom-container mb-12 sm:mb-16 grid lg:grid-cols-2 gap-8">
       <div>
         <h2 className="text-verde-300 mb-4 text-4xl">Nossos Contatos</h2>
         <p className="text-gray-200 text-balance mb-8">
