@@ -25,7 +25,7 @@ const scheduleInfo = [
 
 const Schedule = () => {
   return (
-    <section className="custom-container sm:py-16 mb-12 sm:mb-16 bg-[url(/src/assets/svg/pattern.svg)] bg-no-repeat bg-contain bg-center">
+    <section className="custom-container sm:py-16 bg-[url(/src/assets/svg/pattern.svg)] bg-no-repeat bg-contain bg-center">
       <p className="text-verde-200 mb-4 text-sm text-center tracking-widest uppercase">Ciclo natural</p>
       <h2 className="mb-8 text-4xl sm:text-6xl text-balance text-center">Ritmo da Floresta</h2>
       <div className="grid sm:grid-cols-3 gap-4 sm:gap-8 sm:*:even:translate-y-12 sm:*:even:hover:translate-y-10 sm:*:odd:hover:-translate-y-2 *:transition-transform">

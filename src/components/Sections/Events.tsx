@@ -2,7 +2,7 @@ import EventsCards from "./EventsCards";
 
 const Events = () => {
   return (
-    <section className="py-12 sm:py-16 mb-12 sm:mb-16 bg-verde-900">
+    <section className="py-12 sm:py-16 bg-verde-900">
       <div className="custom-container m-auto">
         <p className="text-verde-200 mb-4 text-sm text-center tracking-widest uppercase">Conecte-se com a natureza</p>
         <h2 className="mb-8 mx-auto max-w-3xl text-4xl sm:text-6xl text-center text-balance capitalize">

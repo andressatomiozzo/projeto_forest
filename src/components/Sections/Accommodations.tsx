@@ -30,7 +30,7 @@ const acomodationsImages = [
 
 const Accommodations = () => {
   return (
-    <section className="custom-container m-auto mb-12 sm:mb-16 pt-16 grid lg:grid-cols-[2fr_3fr] gap-8 radial-gradient">
+    <section className="custom-container m-auto pt-16 grid lg:grid-cols-[2fr_3fr] gap-8 radial-gradient">
       <div className="content-end bg-[url(/src/assets/svg/pattern.svg)] bg-no-repeat bg-contain bg-bottom-left">
         <h2 className="mb-8 text-4xl lg:text-5xl font-serif">Refúgio Natural</h2>
         <ul className="flex flex-col gap-4">

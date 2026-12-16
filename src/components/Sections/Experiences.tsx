@@ -34,7 +34,7 @@ const expImages = [
 
 const Experiences = () => {
   return (
-    <section className="custom-container mb-12 sm:mb-16 grid sm:grid-cols-2 gap-8">
+    <section className="custom-container grid sm:grid-cols-2 gap-8">
       <div className="bg-verde-900 p-6 sm:p-8 rounded-xl">
         <p className="text-verde-200 mb-4 text-sm tracking-widest uppercase">Experiência explusivas</p>
         <h2 className="mb-8 text-3xl sm:text-4xl lg:text-5xl text-balance capitalize">Escolha sua próxima aventura</h2>
